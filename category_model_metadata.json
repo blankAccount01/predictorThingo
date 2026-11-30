@@ -1,0 +1,38 @@
+{
+  "target": "hours_spent",
+  "target_transform": "log1p",
+  "category_blend_weight": 0.25,
+  "categories": [
+    "app",
+    "game",
+    "tool",
+    "website"
+  ],
+  "cat_features": [
+    "commit_cadence",
+    "primary_language",
+    "framework",
+    "uses_game_engine",
+    "has_tests",
+    "has_ci_config",
+    "has_dockerfile",
+    "has_backend",
+    "has_database",
+    "has_custom_art",
+    "readme_has_install_instructions",
+    "has_license",
+    "has_docs_folder",
+    "url_is_live",
+    "hosting_type",
+    "is_mobile_responsive",
+    "has_custom_domain",
+    "project_category",
+    "is_multiplayer",
+    "mentions_ai_api",
+    "is_clone_or_tutorial",
+    "is_forked_from_template",
+    "author_prior_projects",
+    "author_account_age_years"
+  ],
+  "global_model": "catboost_global.cbm"
+}
